@@ -9,6 +9,7 @@ app.use(cors())
 app.use(express.json())
 app.use(morgan("dev"))
 
+app.get("/api/v1", (req, res)=>{res.send("Welcome to PrepMirrors API version 1.0")})
 app.use("/api/v1/resumes", resumeRouter)
 
 
