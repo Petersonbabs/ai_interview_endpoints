@@ -4,6 +4,7 @@ import cors from "cors"
 import morgan from "morgan"
 
 import resumeRouter from "./routes/resume.route.js"
+import errorHandler from "./middlewares/errorHandler.js"
 
 app.use(cors())
 app.use(express.json())
@@ -18,6 +19,4 @@ app.all("/{*any}", (req, res)=>{
     res.status(404).json({message: `${req.method} ${req.originalUrl} is not an endpoint on the server`})
 })
 
-app.use("/{any}", (req, res)=>{
-    res.json({message: "Server error"})
-})
+app.use("/{any}", errorHandler)
