@@ -1,9 +1,11 @@
 import express from "express"
 import dotenv from "dotenv"
+import Development from "./config/development.ts"
 dotenv.config()
 const app = express()
 const PORT = process.env.PORT || 4000
-app.listen(PORT, ()=>{
+app.listen(PORT, async () => {
+    // await new Development.db()
     console.log("App is running..")
 })
 

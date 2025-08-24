@@ -1,0 +1,34 @@
+import app from "./app.ts";
+import express from "express"
+import cors from "cors"
+import morgan from "morgan"
+import Development from "./config/development.ts";
+
+import resumeRouter from "./routes/resume.route.ts"
+import errorHandler from "./middlewares/errorHandler.ts"
+import adminRouter from "./routes/admin.ts"
+
+app.use(cors())
+app.use((express.json()))
+app.use(morgan("dev"))
+
+app.get("/api/v1", (req, res) => { res.send("Welcome to PrepMirrors API version 1.0") })
+app.use("/api/v1/resumes", resumeRouter)
+app.use("/api/v1/admin", adminRouter)
+import transporter from "./integrations/nodemailer.ts"
+
+
+
+const start = async () => {
+    if (process.env.NODE_ENV === "development") {
+        await new Development().db();
+    }
+};
+start();
+
+
+app.all("/{*any}", (req, res) => {
+    res.status(404).json({ message: `${req.method} ${req.originalUrl} is not an endpoint on the server` })
+})
+
+app.use("/{any}", errorHandler)
