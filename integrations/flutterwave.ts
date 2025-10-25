@@ -2,7 +2,6 @@
 import Flutterwave from "flutterwave-node-v3"
 import dotEnv from "dotenv"
 dotEnv.config()
-console.log(process.env.FLW_SECRET_KEY)
 const flw = new Flutterwave(process.env.FLW_PUBLIC_KEY as string, process.env.FLW_SECRET_KEY as string)
 
 // ACTICATE SUBSCRIPTION

@@ -1,6 +1,7 @@
 import mongoose from "mongoose";
 import { GENDER, IUser } from "../types";
 import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
+import { SUBSCRIPTION_PLANS } from "../constants/subscrition";
 
 
 const userSchema = new mongoose.Schema<IUser>({
@@ -30,7 +31,13 @@ const userSchema = new mongoose.Schema<IUser>({
         required: true
     },
     interviewsTaken: { type: Number, default: 0 },
-    freeInterviewLimit: { type: Number, default: 3 }
+    freeInterviewLimit: { type: Number, default: 3 },
+    subscription: {
+        plan: { type: String, enum: SUBSCRIPTION_PLANS, default: SUBSCRIPTION_PLANS.FREE },
+        activatedAt: { type: Date },
+        expiresAt: { type: Date }
+    },
+    provider: { type: String, enum: ["google", "linkedin", "email"] }
 }, { timestamps: true })
 
 

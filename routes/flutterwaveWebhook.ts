@@ -1,7 +1,8 @@
 // routes/flutterwaveWebhook.ts
 import express from 'express';
 import crypto from 'crypto';
-import UserSchema  from '../models/user.model';
+import UserSchema from '../models/user.model';
+import { SUBSCRIPTION_PLANS, SUBSCRIPTION_AMOUNTS } from '../constants/subscrition';
 
 const router = express.Router();
 
@@ -22,17 +23,13 @@ router.post('/webhook', express.json(), async (req, res) => {
     const amount = Number(payload.data.amount);
 
     // Match plan by amount
-    const plan = amount === 29
-      ? 'pro'
-      : amount === 49
-        ? 'premium'
-        : 'trial';
+    // const plan =  SUBSCRIPTION_PLANS.PRO 
 
     // Update user plan
     const user = await UserSchema.findOne({ email });
     if (user) {
       user.subscription = {
-        plan,
+        plan: "PRO",
         activatedAt: new Date(),
         expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), // 30 days
       };

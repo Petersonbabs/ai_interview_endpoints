@@ -21,4 +21,11 @@ interface IUser {
     gender: GENDER;
     interviewsTaken: number;
     freeInterviewLimit: number;
+    subscription?: {
+        plan: "FREE" | "PRO";
+        activatedAt: Date;
+        expiresAt: Date;
+
+    };
+    provider: "google" | "linkedin" | "email";
 }
