@@ -1,7 +1,13 @@
 import dotenv from "dotenv";
 dotenv.config();
-
+const ELEVENLABS_BASE_URL = process.env.ELEVENLABS_BASE_URL
+const ELEVEN_LABS_QUICK_AGENT_ID = process.env.ELEVENLABS_QUICK_INTERVIEW_AGENT_ID
+const ELEVEN_LABS_API_KEY = process.env.ELEVEN_LABS_API_KEY
 const MONGODB_URI = process.env.MONGODB_URI;
+
 export {
-    MONGODB_URI
+    MONGODB_URI,
+    ELEVENLABS_BASE_URL,
+    ELEVEN_LABS_QUICK_AGENT_ID,
+    ELEVEN_LABS_API_KEY
 }
