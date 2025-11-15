@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
-import { GENDER, IUser } from "../types/index.ts";
+import { GENDER, IUser } from "../types/index";
 import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.ts";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
 import { compare, genSalt, hash } from "bcryptjs";
 import { Model } from "mongoose";
 import { verifyGoogleToken } from "../utils/auths/Google"

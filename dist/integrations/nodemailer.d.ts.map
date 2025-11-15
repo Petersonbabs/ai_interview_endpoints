@@ -1,0 +1,1 @@
+{"version":3,"file":"nodemailer.d.ts","sourceRoot":"","sources":["../../integrations/nodemailer.ts"],"names":[],"mappings":"AAAA,OAAO,UAAU,MAAM,YAAY,CAAC;AAGpC,QAAA,MAAM,WAAW,kIASf,CAAC;AAUH,eAAO,MAAM,SAAS,GAAU,0BAAwB;IAAC,KAAK,EAAE,MAAM,GAAG,MAAM,EAAE,CAAC;IAAC,OAAO,EAAE,MAAM,CAAC;IAAC,IAAI,EAAE,MAAM,CAAC;CAAC,kBAcjH,CAAC;AAGF,eAAe,WAAW,CAAC"}

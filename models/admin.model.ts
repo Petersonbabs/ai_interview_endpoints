@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { IAdmin } from "../types/admin.ts";
+import { IAdmin } from "../types/admin";
 
 const adminSchema = new mongoose.Schema<IAdmin>(
   {

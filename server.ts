@@ -1,15 +1,15 @@
-import app from "./app.ts";
+import app from "./app";
 import express from "express"
 import cors from "cors"
 import morgan from "morgan"
-import Development from "./config/development.ts";
+import Development from "./config/development";
 
-import resumeRouter from "./routes/resume.route.ts"
-import errorHandler from "./middlewares/errorHandler.ts"
-import adminRouter from "./routes/admin.ts"
-import elevenlabsRouter from "./routes/elevenlabs.ts"
-import authRouter from "./routes/authRouter.ts"
-import userRouter from "./routes/userRouter.ts"
+import resumeRouter from "./routes/resume.route"
+import errorHandler from "./middlewares/errorHandler"
+import adminRouter from "./routes/admin"
+import elevenlabsRouter from "./routes/elevenlabs"
+import authRouter from "./routes/authRouter"
+import userRouter from "./routes/userRouter"
 
 app.use(cors())
 app.use((express.json()))
@@ -22,7 +22,7 @@ app.use("/api/v1/elevenlabs", elevenlabsRouter)
 app.use("/api/v1/auth", authRouter)
 app.use("/api/v1", userRouter)
 
-import transporter from "./integrations/nodemailer.ts"
+import transporter from "./integrations/nodemailer"
 
 
 
