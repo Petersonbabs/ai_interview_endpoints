@@ -8,6 +8,8 @@ import resumeRouter from "./routes/resume.route.ts"
 import errorHandler from "./middlewares/errorHandler.ts"
 import adminRouter from "./routes/admin.ts"
 import elevenlabsRouter from "./routes/elevenlabs.ts"
+import authRouter from "./routes/authRouter.ts"
+import userRouter from "./routes/userRouter.ts"
 
 app.use(cors())
 app.use((express.json()))
@@ -17,6 +19,8 @@ app.get("/api/v1", (req, res) => { res.send("Welcome to PrepMirrors API version 
 app.use("/api/v1/resumes", resumeRouter)
 app.use("/api/v1/admin", adminRouter)
 app.use("/api/v1/elevenlabs", elevenlabsRouter)
+app.use("/api/v1/auth", authRouter)
+app.use("/api/v1", userRouter)
 
 import transporter from "./integrations/nodemailer.ts"
 

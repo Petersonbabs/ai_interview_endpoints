@@ -52,3 +52,25 @@ export const SUBSCRIPTION_AMOUNTS = {
     PRO: 29, // $29 for Pro plan
     PREMIUM: 49 // $49 for Premium plan
 }
+
+export const SUBSCRIBER_TOKENS = {
+    FREE: 150,
+    PRO: 750
+}
+
+export const SUBSCRIPTION_FEATURES = {
+    FREE: [
+        { feature: "Access to basic interview questions", available: true },
+        { feature: "Limited interview feedback", available: false },
+        { feature: "Basic analytics and progress tracking", available: false },
+    ],
+    PRO: [
+        { feature: "Take Ai-mock interviews", available: true },
+        { feature: "Comprehensive feedback reports", available: true },
+        { feature: "Advanced analytics and progress tracking", available: true },
+        { feature: "Priority customer support", available: true },
+        { feature: "Progress tracking", available: true },
+        { feature: "Downloadable reports", available: true },
+        { feature: "Performance analytics", available: true },
+    ]
+}

@@ -5,27 +5,34 @@ export enum GENDER {
     FEMALE = "FEMALE"
 }
 
-interface IUser {
+export type AuthProviders = "google" | "linkedin";
+
+
+export interface IUser {
     name: string;
     email: string;
     password: string;
     resume: boolean;
     profession: string;
-    jobRole: string;
+    targetRole: string;
     phoneNumber: string;
     linkedinUrl: string;
-    country:string;
+    country: string;
     experienceLevel: EXPERIENCE_LEVEL;
     jobType: JOB_TYPE;
     techStack: string[];
     gender: GENDER;
     interviewsTaken: number;
+    signedWithThirdParty: boolean;
     freeInterviewLimit: number;
     subscription?: {
         plan: "FREE" | "PRO";
         activatedAt: Date;
         expiresAt: Date;
-
+        allowedActions: string[];
     };
-    provider: "google" | "linkedin" | "email";
+    profilePic: string;
+    provider: AuthProviders;
+    role: "user" | "admin";
+    careerGoal: "first-job" | "switching" | "improving" | "advancing"
 }
