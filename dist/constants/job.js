@@ -1,0 +1,15 @@
+export var JOB_TYPE;
+(function (JOB_TYPE) {
+    JOB_TYPE["FULL_TIME"] = "FULL_TIME";
+    JOB_TYPE["PART_TIME"] = "PART_TIME";
+    JOB_TYPE["HYBRID"] = "HYBRID";
+})(JOB_TYPE || (JOB_TYPE = {}));
+export var EXPERIENCE_LEVEL;
+(function (EXPERIENCE_LEVEL) {
+    EXPERIENCE_LEVEL["INTERN"] = "INTERN";
+    EXPERIENCE_LEVEL["ENTRY"] = "ENTRY";
+    EXPERIENCE_LEVEL["MID"] = "MID";
+    EXPERIENCE_LEVEL["SENIOR"] = "SENIOR";
+    EXPERIENCE_LEVEL["LEAD"] = "LEAD";
+})(EXPERIENCE_LEVEL || (EXPERIENCE_LEVEL = {}));
+//# sourceMappingURL=job.js.map

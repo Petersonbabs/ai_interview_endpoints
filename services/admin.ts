@@ -1,11 +1,11 @@
-import adminModel from "../models/admin.model.ts";
-import { resetPasswordTemplate, sendAdminPassword } from "../utils/mailTemplates.ts";
-import { generateOTP, generateSecurePassword } from "../utils/utils.ts";
-import { sendEmail } from "../integrations/nodemailer.ts";
+import adminModel from "../models/admin.model";
+import { resetPasswordTemplate, sendAdminPassword } from "../utils/mailTemplates";
+import { generateOTP, generateSecurePassword } from "../utils/utils";
+import { sendEmail } from "../integrations/nodemailer";
 import bcrypt from "bcryptjs";
 import jwt, { SignOptions } from "jsonwebtoken";
-import blackListedTokens from "../models/blackListedToken.ts"
-import { getAllSubcriptions } from "../integrations/flutterwave.ts"
+import blackListedTokens from "../models/blackListedToken"
+import { getAllSubcriptions } from "../integrations/flutterwave"
 
 class AdminService {
     data: any;

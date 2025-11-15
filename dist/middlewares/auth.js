@@ -1,0 +1,41 @@
+import blackListTokenModel from "../models/blackListedToken";
+import adminModel from "../models/admin.model";
+import jwt from "jsonwebtoken";
+export const isAdmin = async (req, res, next) => {
+    try {
+        let token;
+        if (req.headers.authorization && req.headers.authorization.startsWith("Bearer ")) {
+            token = req.headers.authorization.split(" ")[1];
+        }
+        if (!token) {
+            return res.status(403).json({
+                success: false,
+                message: "No token"
+            });
+        }
+        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+        const admin = await adminModel.findOne({ email: decoded.email });
+        if (!admin) {
+            return res.status(403).json({
+                success: false,
+                message: "Invalid token"
+            });
+        }
+        const blacklisted = await blackListTokenModel.findOne({ token });
+        if (blacklisted) {
+            return res.status(403).json({
+                success: false,
+                message: "Unauthorized"
+            });
+        }
+        req.admin = admin;
+        next();
+    }
+    catch (error) {
+        console.log(error);
+        return res.status(400).json({
+            error
+        });
+    }
+};
+//# sourceMappingURL=auth.js.map
