@@ -1,3 +1,4 @@
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/subscrition";
 import userModel from "../models/user.model";
 
 class SubscriptionService {
@@ -31,7 +32,10 @@ class SubscriptionService {
             user.subscription = {
                 plan,
                 activatedAt: new Date(),
-                expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), // 30 days
+                expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), 
+                allowedActions: plan === SUBSCRIPTION_PLANS.PRO ?
+                    [...Object.values(USER_ACTIONS), ...Object.values(SUBSCRIBER_ACTIONS)] :
+                    [...Object.values(USER_ACTIONS)]
             };
             await user.save();
         } catch (error) {
