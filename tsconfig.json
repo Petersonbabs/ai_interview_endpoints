@@ -15,17 +15,19 @@
     // "types": ["node"],
     "declaration": true,
     "declarationMap": true,
-    "sourceMap": true
+    "sourceMap": true,
   },
   "ts-node": {
     "esm": true,
     "experimentalSpecifierResolution": "node"
   },
-  "include": ["/**/*", "server.ts"],
+  "include": ["**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }
 
+
 // {
+  // "include": ["/**/*", "server.ts"],
 //   "compilerOptions": {
 //     /* Visit https://aka.ms/tsconfig to read more about this file */
 
