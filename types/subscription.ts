@@ -2,7 +2,7 @@ import { Types } from "mongoose";
 
 export type SubscriptionPlansType = "FREE" | "PRO";
 
-interface ISubscription {
+export interface ISubscription {
     user: Types.ObjectId
     plan: SubscriptionPlansType;
     activatedAt: Date;
