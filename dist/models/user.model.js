@@ -1,10 +1,10 @@
 import mongoose from "mongoose";
-import { GENDER } from "../types/index";
-import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
-import { SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
+import { GENDER } from "../types/index.js";
+import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job.js";
+import { SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.js";
 import { compare, genSalt, hash } from "bcryptjs";
-import { verifyGoogleToken } from "../utils/auths/Google";
-import { verifyLinkedInToken } from "../utils/auths/linkedin";
+import { verifyGoogleToken } from "../utils/auths/Google.js";
+import { verifyLinkedInToken } from "../utils/auths/linkedin.js";
 const careerGoals = [{
         id: 'first-job',
         label: 'Landing my first job'

@@ -1,5 +1,5 @@
 import { NextFunction, Response } from "express";
-import BugReport from "../models/bug.model"
+import BugReport from "../models/bug.model.js"
 
 // submit a report
 exports.createReport = async (req: any, res: Response, next: NextFunction) => {

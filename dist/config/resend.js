@@ -1,5 +1,5 @@
 import { Resend } from "resend";
-import { RESEND_API_KEY } from "../core/config";
+import { RESEND_API_KEY } from "../core/config.js";
 const resend = new Resend(RESEND_API_KEY);
 async function sendEmail({ Subject, Email, Html }) {
     try {

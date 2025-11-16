@@ -1,4 +1,4 @@
-import { IUser } from "../types/index"
+import { IUser } from "../types/index.js"
 import { NextFunction, Response } from "express"
 
 export const checkPlan = (allowedPlans: Array<"FREE" | "PRO"> = []) => {

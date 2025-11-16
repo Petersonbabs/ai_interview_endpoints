@@ -1,4 +1,4 @@
-import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
+import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job.js";
 export declare enum GENDER {
     MALE = "MALE",
     FEMALE = "FEMALE"

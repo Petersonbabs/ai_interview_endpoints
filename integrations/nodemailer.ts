@@ -12,7 +12,7 @@ const transporter = nodemailer.createTransport({
     }
 });
 
-transporter.verify((err, success) => {
+transporter.verify((err:any, success:any) => {
     if (err) {
         console.log(err);
     } else {

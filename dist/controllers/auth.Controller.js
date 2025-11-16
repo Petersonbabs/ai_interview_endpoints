@@ -1,7 +1,7 @@
-import UserService from "../services/user";
+import UserService from "../services/user.js";
 import jwt from "jsonwebtoken";
-import blackListTokenModel from "../models/blackListedToken";
-import userModel from "../models/user.model";
+import blackListTokenModel from "../models/blackListedToken.js";
+import userModel from "../models/user.model.js";
 async function signup(req, res) {
     try {
         const user = await new UserService(req.body).createUser();

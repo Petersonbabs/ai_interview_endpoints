@@ -1,6 +1,6 @@
-import { requestPasswordResetHandler, createAdminHandler, loginAdminHandler, resetPasswordHandler, logoutAdmin, getSubsHandler } from "../controllers/admin.controller";
-import { isAdmin } from "../middlewares/auth"
-import router from "../core/routerConfig";
+import { requestPasswordResetHandler, createAdminHandler, loginAdminHandler, resetPasswordHandler, logoutAdmin, getSubsHandler } from "../controllers/admin.controller.js";
+import { isAdmin } from "../middlewares/auth.js"
+import router from "../core/routerConfig.js";
 const adminRouter = router;
 
 adminRouter.post("/create", createAdminHandler)

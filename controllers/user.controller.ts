@@ -1,5 +1,5 @@
 import { Response } from "express"
-import UserService from "../services/user"
+import UserService from "../services/user.js"
 export const updateUser = async (req: any, res: Response) => {
     try {
         const userId = req.user._id

@@ -1,4 +1,4 @@
-import AdminService from "../services/admin";
+import AdminService from "../services/admin.js";
 export const createAdminHandler = async (req, res, next) => {
     try {
         const { name, email } = req.body;

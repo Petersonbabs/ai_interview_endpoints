@@ -1,5 +1,5 @@
 import { NextFunction, Request, Response } from "express";
-import AdminService from "../services/admin";
+import AdminService from "../services/admin.js";
 
 export const createAdminHandler = async (req: Request, res: Response, next: NextFunction) => {
     try {

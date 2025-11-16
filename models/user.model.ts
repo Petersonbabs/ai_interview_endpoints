@@ -1,11 +1,11 @@
 import mongoose from "mongoose";
-import { GENDER, IUser } from "../types/index";
-import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
+import { GENDER, IUser } from "../types/index.js";
+import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job.js";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.js";
 import { compare, genSalt, hash } from "bcryptjs";
 import { Model } from "mongoose";
-import { verifyGoogleToken } from "../utils/auths/Google"
-import { verifyLinkedInToken } from "../utils/auths/linkedin"
+import { verifyGoogleToken } from "../utils/auths/Google.js"
+import { verifyLinkedInToken } from "../utils/auths/linkedin.js"
 
 export interface IUserModel extends Model<IUser> {
     findByCredentials(
