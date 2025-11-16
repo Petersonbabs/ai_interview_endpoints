@@ -1,12 +1,12 @@
 import { NextFunction, Response } from "express";
-import BugReport from "../models/bug.model.ts"
+import BugReport from "../models/bug.model"
 
 // submit a report
 exports.createReport = async (req: any, res: Response, next: NextFunction) => {
     try {
         // example: attachments handled by multer/cloudinary -> provide array of {url, filename}
         const { title, description, stepsToReproduce, expectedResult, actualResult, severity, environment, reporter } = req.body;
-        const attachments = req.files?.map(f => ({ url: f.path || f.secure_url, filename: f.originalname })) || [];
+        const attachments = req.files?.map((f:any) => ({ url: f.path || f.secure_url, filename: f.originalname })) || [];
 
         const report = await BugReport.create({
             title,
