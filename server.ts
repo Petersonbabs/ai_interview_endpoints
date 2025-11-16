@@ -11,7 +11,9 @@ import elevenlabsRouter from "./routes/elevenlabs.js"
 import authRouter from "./routes/authRouter.js"
 import userRouter from "./routes/userRouter.js"
 
-app.use(cors())
+app.use(cors({
+    origin: ["https://www.prepmirrors.com", "http://localhost:3000"]
+}))
 app.use((express.json()))
 app.use(morgan("dev"))
 
