@@ -1,4 +1,4 @@
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/subscrition";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
 import userModel from "../models/user.model";
 
 class SubscriptionService {

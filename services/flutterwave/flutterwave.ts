@@ -1,3 +1,3 @@
-import Flutterwave from "flutterwave-node-v3"
+// import Flutterwave from "flutterwave-node-v3"
 
-const flw = new Flutterwave()
+// const flw = new Flutterwave()

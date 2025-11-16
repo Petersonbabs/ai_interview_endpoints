@@ -1,7 +1,8 @@
+import { NextFunction, Response } from "express";
 import BugReport from "../models/bug.model.ts"
 
 // submit a report
-exports.createReport = async (req, res, next) => {
+exports.createReport = async (req: any, res: Response, next: NextFunction) => {
     try {
         // example: attachments handled by multer/cloudinary -> provide array of {url, filename}
         const { title, description, stepsToReproduce, expectedResult, actualResult, severity, environment, reporter } = req.body;
@@ -31,7 +32,7 @@ exports.createReport = async (req, res, next) => {
 };
 
 // list reports (with simple pagination + filters)
-exports.listReports = async (req, res, next) => {
+exports.listReports = async (req: any, res: Response, next: NextFunction) => {
     try {
         const { page = 1, limit = 20, status, severity, q } = req.query;
         const filter: { status: string, severity: number, $text: any } = { severity: 0, status: "", $text: "" };
@@ -52,7 +53,7 @@ exports.listReports = async (req, res, next) => {
 };
 
 // update status / assign / add comment
-exports.updateReport = async (req, res, next) => {
+exports.updateReport = async (req: any, res: Response, next: NextFunction) => {
     try {
         const { id } = req.params;
         const updates = req.body;

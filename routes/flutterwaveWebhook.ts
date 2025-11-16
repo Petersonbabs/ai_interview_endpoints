@@ -2,7 +2,7 @@
 import express from 'express';
 import crypto from 'crypto';
 import UserSchema from '../models/user.model';
-import { SUBSCRIPTION_PLANS, SUBSCRIPTION_AMOUNTS } from '../constants/subscrition';
+import { SUBSCRIPTION_PLANS, SUBSCRIPTION_AMOUNTS } from '../constants/actions';
 
 const router = express.Router();
 
@@ -28,11 +28,11 @@ router.post('/webhook', express.json(), async (req, res) => {
     // Update user plan
     const user = await UserSchema.findOne({ email });
     if (user) {
-      user.subscription = {
-        plan: "PRO",
-        activatedAt: new Date(),
-        expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), // 30 days
-      };
+      // user.subscription = {
+      //   plan: "PRO",
+      //   activatedAt: new Date(),
+      //   expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), // 30 days
+      // };
       await user.save();
     }
   }
