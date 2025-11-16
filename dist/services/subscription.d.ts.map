@@ -1,0 +1,1 @@
+{"version":3,"file":"subscription.d.ts","sourceRoot":"","sources":["../../services/subscription.ts"],"names":[],"mappings":"AAGA,cAAM,mBAAmB;IACrB,IAAI,EAAE,GAAG,CAAC;IACV,MAAM,EAAE,MAAM,EAAE,CAAC;gBACL,IAAI,EAAE,GAAG;IAKrB,OAAO,CAAC,aAAa;IASf,aAAa;CA0BtB;AAED,eAAe,mBAAmB,CAAC"}
