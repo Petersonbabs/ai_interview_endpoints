@@ -3,4 +3,4 @@ declare function signup(req: Request, res: Response): Promise<Response<any, Reco
 export declare function authenticate(req: any, res: Response): Promise<Response<any, Record<string, any>>>;
 export declare const loginHandler: (req: Request, res: Response) => Promise<Response<any, Record<string, any>>>;
 export { signup };
-//# sourceMappingURL=auth.Controller.d.ts.map
+//# sourceMappingURL=auth.controller.d.ts.map

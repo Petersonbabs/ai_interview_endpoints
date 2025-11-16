@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { authenticate, signup, loginHandler } from "../controllers/auth.Controller";
+import { authenticate, signup, loginHandler } from "../controllers/auth.controller";
 const authRouter = Router();
 authRouter.post("/signup", signup);
 authRouter.post("/authenticate", authenticate);

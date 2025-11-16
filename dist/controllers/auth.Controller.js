@@ -76,4 +76,4 @@ export const loginHandler = async (req, res) => {
     }
 };
 export { signup };
-//# sourceMappingURL=auth.Controller.js.map
+//# sourceMappingURL=auth.controller.js.map
