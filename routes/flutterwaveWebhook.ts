@@ -1,8 +1,8 @@
 // routes/flutterwaveWebhook.ts
 import express from 'express';
 import crypto from 'crypto';
-import UserSchema from '../models/user.model';
-import { SUBSCRIPTION_PLANS, SUBSCRIPTION_AMOUNTS } from '../constants/actions';
+import UserSchema from '../models/user.model.js';
+import { SUBSCRIPTION_PLANS, SUBSCRIPTION_AMOUNTS } from '../constants/actions.js';
 
 const router = express.Router();
 

@@ -1,5 +1,5 @@
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
-import userModel from "../models/user.model";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.js";
+import userModel from "../models/user.model.js";
 
 class SubscriptionService {
     data: any;

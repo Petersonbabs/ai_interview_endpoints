@@ -1,4 +1,4 @@
-import { IUser } from "../types/index";
+import { IUser } from "../types/index.js";
 import { Model } from "mongoose";
 export interface IUserModel extends Model<IUser> {
     findByCredentials(loginId: string, password?: string, provider?: "google" | "linkedin", providerToken?: string): Promise<Omit<IUser, "password"> & {

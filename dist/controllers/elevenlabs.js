@@ -1,4 +1,4 @@
-import { ELEVENLABS_BASE_URL, ELEVEN_LABS_API_KEY } from "../core/config";
+import { ELEVENLABS_BASE_URL, ELEVEN_LABS_API_KEY } from "../core/config.js";
 export const fetchConversationToken = async (req, res) => {
     try {
         const { agentId } = req.query;

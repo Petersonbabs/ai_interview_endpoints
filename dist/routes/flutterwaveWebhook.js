@@ -1,7 +1,7 @@
 // routes/flutterwaveWebhook.ts
 import express from 'express';
 import crypto from 'crypto';
-import UserSchema from '../models/user.model';
+import UserSchema from '../models/user.model.js';
 const router = express.Router();
 router.post('/webhook', express.json(), async (req, res) => {
     const hash = crypto.createHmac('sha256', process.env.FLW_SECRET_KEY)

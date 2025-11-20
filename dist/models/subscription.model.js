@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { SUBSCRIPTION_PLANS } from "../constants/actions";
+import { SUBSCRIPTION_PLANS } from "../constants/actions.js";
 const subscriptionSchema = new mongoose.Schema({
     user: { type: mongoose.Schema.Types.ObjectId, ref: "users", required: true },
     plan: { type: String, enum: SUBSCRIPTION_PLANS, required: true },

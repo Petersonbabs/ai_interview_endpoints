@@ -1,6 +1,6 @@
 import express from "express"
 import dotenv from "dotenv"
-import Development from "./config/development"
+import Development from "./config/development.js"
 dotenv.config()
 const app = express()
 const PORT = process.env.PORT || 4000

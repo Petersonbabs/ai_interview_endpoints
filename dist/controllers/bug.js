@@ -1,4 +1,4 @@
-import BugReport from "../models/bug.model";
+import BugReport from "../models/bug.model.js";
 // submit a report
 exports.createReport = async (req, res, next) => {
     try {

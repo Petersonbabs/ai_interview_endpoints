@@ -1,5 +1,5 @@
-import blackListTokenModel from "../models/blackListedToken";
-import adminModel from "../models/admin.model";
+import blackListTokenModel from "../models/blackListedToken.js";
+import adminModel from "../models/admin.model.js";
 import jwt from "jsonwebtoken";
 export const isAdmin = async (req, res, next) => {
     try {

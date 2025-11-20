@@ -1,5 +1,5 @@
-import { JWT_SECRET } from "../core/config";
-import userModel from "../models/user.model";
+import { JWT_SECRET } from "../core/config.js";
+import userModel from "../models/user.model.js";
 import { AuthProviders } from "../types";
 import jwt from "jsonwebtoken"
 

@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { IAdmin } from "../types/admin";
+import { IAdmin } from "../types/admin.js";
 declare const adminModel: mongoose.Model<IAdmin, {}, {}, {}, mongoose.Document<unknown, {}, IAdmin, {}> & IAdmin & {
     _id: mongoose.Types.ObjectId;
 } & {
