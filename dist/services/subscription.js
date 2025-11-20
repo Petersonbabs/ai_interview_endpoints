@@ -27,6 +27,7 @@ class SubscriptionService {
                 return;
             }
             user.subscription = {
+                isActive: true,
                 plan,
                 activatedAt: new Date(),
                 expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),

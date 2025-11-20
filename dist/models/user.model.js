@@ -5,48 +5,6 @@ import { SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
 import { compare, genSalt, hash } from "bcryptjs";
 import { verifyGoogleToken } from "../utils/auths/Google";
 import { verifyLinkedInToken } from "../utils/auths/linkedin";
-const careerGoals = [{
-        id: 'first-job',
-        label: 'Landing my first job'
-    }, {
-        id: 'switching',
-        label: 'Switching roles or industries'
-    }, {
-        id: 'improving',
-        label: 'Improving interview skills'
-    }, {
-        id: 'advancing',
-        label: 'Advancing in my career'
-    }];
-const roles = [{
-        id: 'software-engineer',
-        label: 'Software Engineer'
-    }, {
-        id: 'product-manager',
-        label: 'Product Manager'
-    }, {
-        id: 'data-scientist',
-        label: 'Data Scientist'
-    }, {
-        id: 'ux-designer',
-        label: 'UX Designer'
-    }, {
-        id: 'marketing',
-        label: 'Marketing Manager'
-    }, {
-        id: 'sales',
-        label: 'Sales Representative'
-    }];
-const experiences = [{
-        id: 'entry',
-        label: 'Entry level (0-2 years)'
-    }, {
-        id: 'mid',
-        label: 'Mid level (3-5 years)'
-    }, {
-        id: 'senior',
-        label: 'Senior level (5+ years)'
-    }];
 const userSchema = new mongoose.Schema({
     name: { type: String, required: true },
     email: { type: String, required: true, unique: true, lowercase: true },
@@ -75,6 +33,7 @@ const userSchema = new mongoose.Schema({
     interviewsTaken: { type: Number, default: 0 },
     freeInterviewLimit: { type: Number, default: 3 },
     subscription: {
+        isActive: { type: Boolean, default: false },
         plan: { type: String, enum: SUBSCRIPTION_PLANS, default: SUBSCRIPTION_PLANS.FREE },
         activatedAt: { type: Date },
         expiresAt: { type: Date },

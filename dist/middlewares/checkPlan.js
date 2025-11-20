@@ -15,4 +15,14 @@ export const checkPlan = (allowedPlans = []) => {
         next();
     };
 };
+export const isSubscriber = async (req, res, next) => {
+    const user = req.user;
+    if (!user.subscription?.isActive) {
+        return res.status(403).json({
+            success: false,
+            message: "Only subscribers can perform this action"
+        });
+    }
+    next();
+};
 //# sourceMappingURL=checkPlan.js.map

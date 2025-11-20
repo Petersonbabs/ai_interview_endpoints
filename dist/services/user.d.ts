@@ -27,10 +27,6 @@ declare class UserService {
     }): Promise<{
         success: boolean;
         token: string;
-        user: Omit<import("../types").IUser, "password"> & {
-            _id: string;
-            role: string;
-        };
     }>;
     updateUser(): Promise<{
         success: boolean;

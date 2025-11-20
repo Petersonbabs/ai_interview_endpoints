@@ -7,6 +7,11 @@ export default {
     AUTH_PROVIDERS: {
         Google: "Google",
         Linkedin: "Linkedin"
+    },
+    INTERVIEW_TYPES: {
+        Technical: "Technical",
+        Behavioral: "Behavioral",
+        Mixed: "Mixed"
     }
 };
 //# sourceMappingURL=constants.js.map

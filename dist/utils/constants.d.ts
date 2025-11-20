@@ -8,6 +8,11 @@ declare const _default: {
         Google: string;
         Linkedin: string;
     };
+    INTERVIEW_TYPES: {
+        Technical: string;
+        Behavioral: string;
+        Mixed: string;
+    };
 };
 export default _default;
 //# sourceMappingURL=constants.d.ts.map
