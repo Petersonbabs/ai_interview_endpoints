@@ -10,6 +10,7 @@ import adminRouter from "./routes/admin"
 import elevenlabsRouter from "./routes/elevenlabs"
 import authRouter from "./routes/authRouter"
 import userRouter from "./routes/userRouter"
+import interviewRouter from "./routes/interview.route";
 
 app.use(cors())
 app.use((express.json()))
@@ -21,6 +22,7 @@ app.use("/api/v1/admin", adminRouter)
 app.use("/api/v1/elevenlabs", elevenlabsRouter)
 app.use("/api/v1/auth", authRouter)
 app.use("/api/v1", userRouter)
+app.use("/api/v1", interviewRouter)
 
 import transporter from "./integrations/nodemailer"
 

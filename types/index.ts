@@ -30,6 +30,7 @@ export interface IUser {
         activatedAt: Date;
         expiresAt: Date;
         allowedActions: string[];
+        isActive: boolean;
     };
     profilePic: string;
     provider: AuthProviders;

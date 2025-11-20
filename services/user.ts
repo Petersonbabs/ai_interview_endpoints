@@ -88,7 +88,6 @@ class UserService {
         return {
             success: true,
             token,
-            user,
         };
     }
 
