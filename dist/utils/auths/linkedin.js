@@ -4,7 +4,7 @@ const LINKEDIN_CLIENT_SECRET = process.env.LINKEDIN_CLIENT_SECRET;
 const REDIRECT_URI = process.env.LINKEDIN_REDIRECT_URI;
 export async function verifyLinkedInToken(code) {
     // 1. Exchange authorization code for access token
-    const tokenRes = await axios.post("https://www.linkedin.com/oauth/v2/accessToken", new URLSearchParams({
+    const tokenRes = await axios.default.post("https://www.linkedin.com/oauth/v2/accessToken", new URLSearchParams({
         grant_type: "authorization_code",
         code,
         redirect_uri: REDIRECT_URI,
@@ -20,7 +20,7 @@ export async function verifyLinkedInToken(code) {
         throw new Error("Could not get access token from LinkedIn");
     }
     // 2. Fetch user’s basic profile
-    const profileRes = await axios.get("https://api.linkedin.com/v2/me", {
+    const profileRes = await axios.default.get("https://api.linkedin.com/v2/me", {
         headers: {
             Authorization: `Bearer ${accessToken}`
         },
@@ -28,7 +28,7 @@ export async function verifyLinkedInToken(code) {
             projection: "(id,localizedFirstName,localizedLastName,profilePicture(displayImage~:playableStreams))"
         }
     });
-    const emailRes = await axios.get("https://api.linkedin.com/v2/emailAddress", {
+    const emailRes = await axios.default.get("https://api.linkedin.com/v2/emailAddress", {
         headers: {
             Authorization: `Bearer ${accessToken}`
         },

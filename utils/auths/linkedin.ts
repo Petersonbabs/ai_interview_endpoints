@@ -13,7 +13,7 @@ const REDIRECT_URI = process.env.LINKEDIN_REDIRECT_URI!;
 
 export async function verifyLinkedInToken(code: string): Promise<LinkedInProfile> {
   // 1. Exchange authorization code for access token
-  const tokenRes = await axios.post(
+  const tokenRes = await axios.default.post(
     "https://www.linkedin.com/oauth/v2/accessToken",
     new URLSearchParams({
       grant_type: "authorization_code",
@@ -35,7 +35,7 @@ export async function verifyLinkedInToken(code: string): Promise<LinkedInProfile
   }
 
   // 2. Fetch user’s basic profile
-  const profileRes = await axios.get(
+  const profileRes = await axios.default.get(
     "https://api.linkedin.com/v2/me",
     {
       headers: {
@@ -47,7 +47,7 @@ export async function verifyLinkedInToken(code: string): Promise<LinkedInProfile
     }
   );
 
-  const emailRes = await axios.get(
+  const emailRes = await axios.default.get(
     "https://api.linkedin.com/v2/emailAddress",
     {
       headers: {

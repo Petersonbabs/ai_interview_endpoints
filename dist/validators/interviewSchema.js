@@ -2,18 +2,6 @@ import * as z from "zod";
 export const questionsSchema = z.object({
     questions: z.array(z.string())
 });
-// export const feedbackSchema = z.object({
-//    summary: z.string().min(1, "Summary is required"),
-//    hiring_likelihood_percent: z.number(),
-//    strengths: z.array(z.string()),
-//    weeknesses: z.array(z.string()),
-//    scores: {
-//       communication: z.number(),
-//       structure: z.number(),
-//       content: z.string(),
-//       problemSolving: z.string()
-//    }
-// })
 export const feedbackSchema = z.object({
     summary: z.string(),
     hiring_likelihood_percent: z.number().min(0).max(100),
