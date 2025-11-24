@@ -53,4 +53,3 @@ export const resetPasswordTemplate = (name, otp) => {
   </html>
   `;
 };
-//# sourceMappingURL=mailTemplates.js.map

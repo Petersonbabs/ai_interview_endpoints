@@ -10,4 +10,3 @@ const adminSchema = new mongoose.Schema({
 }, { timestamps: true });
 const adminModel = mongoose.model("Admin", adminSchema);
 export default adminModel;
-//# sourceMappingURL=admin.model.js.map

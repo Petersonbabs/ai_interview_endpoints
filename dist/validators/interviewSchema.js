@@ -58,4 +58,3 @@ export const feedbackSchema = z.object({
     }),
     explanation_of_hiring_probability: z.string(),
 });
-//# sourceMappingURL=interviewSchema.js.map

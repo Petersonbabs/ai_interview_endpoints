@@ -89,4 +89,3 @@ export const admin = constants.USER_ROLE.Admin;
 export const superAdmin = constants.USER_ROLE.Super_Admin;
 export const User = constants.USER_ROLE.User;
 export const onlyAdminAndSuperAdmin = permit([admin, superAdmin]);
-//# sourceMappingURL=userAuth.js.map

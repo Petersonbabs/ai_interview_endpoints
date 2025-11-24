@@ -61,4 +61,3 @@ exports.updateReport = async (req, res, next) => {
         next(err);
     }
 };
-//# sourceMappingURL=bug.js.map

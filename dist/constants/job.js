@@ -12,4 +12,3 @@ export var EXPERIENCE_LEVEL;
     EXPERIENCE_LEVEL["SENIOR"] = "SENIOR";
     EXPERIENCE_LEVEL["LEAD"] = "LEAD";
 })(EXPERIENCE_LEVEL || (EXPERIENCE_LEVEL = {}));
-//# sourceMappingURL=job.js.map

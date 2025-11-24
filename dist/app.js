@@ -8,4 +8,3 @@ app.listen(PORT, async () => {
     console.log("App is running..");
 });
 export default app;
-//# sourceMappingURL=app.js.map

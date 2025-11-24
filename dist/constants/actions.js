@@ -64,4 +64,3 @@ export const SUBSCRIPTION_FEATURES = {
         { feature: "Performance analytics", available: true },
     ]
 };
-//# sourceMappingURL=actions.js.map

@@ -94,4 +94,3 @@ userSchema.static("findByCredentials", async function (loginId, password, provid
     return user.toObject();
 });
 export default mongoose.model("users", userSchema);
-//# sourceMappingURL=user.model.js.map

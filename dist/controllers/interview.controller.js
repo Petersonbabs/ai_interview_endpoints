@@ -1,4 +1,4 @@
-import InterviewService from "../services/interviewService";
+import InterviewService from "../services/interviewService.js";
 async function createInterview(req, res) {
     try {
         const userId = req.user?._id;
@@ -92,4 +92,3 @@ async function getInterviewFeedback(req, res) {
     }
 }
 export { createInterview, getMyInterviews, getInterviewById, updateInterview, deleteInterview, generateFeedback, getInterviewFeedback };
-//# sourceMappingURL=interview.controller.js.map

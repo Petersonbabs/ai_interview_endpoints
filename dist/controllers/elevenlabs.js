@@ -46,4 +46,3 @@ export const getSignedUrl = async (req, res) => {
         res.status(500).json({ message: error.message || "Failed to get signed URL" });
     }
 };
-//# sourceMappingURL=elevenlabs.js.map

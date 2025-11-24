@@ -3,12 +3,12 @@ import express from "express";
 import cors from "cors";
 import morgan from "morgan";
 import Development from "./config/development.js";
-import errorHandler from "./middlewares/errorHandler";
-import adminRouter from "./routes/admin";
-import elevenlabsRouter from "./routes/elevenlabs";
-import authRouter from "./routes/authRouter";
-import userRouter from "./routes/userRouter";
-import interviewRouter from "./routes/interview.route";
+import errorHandler from "./middlewares/errorHandler.js";
+import adminRouter from "./routes/admin.js";
+import elevenlabsRouter from "./routes/elevenlabs.js";
+import authRouter from "./routes/authRouter.js";
+import userRouter from "./routes/userRouter.js";
+import interviewRouter from "./routes/interview.route.js";
 app.use(cors({
     origin: ["https://www.prepmirrors.com", "http://localhost:3000"]
 }));
@@ -30,4 +30,3 @@ app.all("/{*any}", (req, res) => {
     res.status(404).json({ message: `${req.method} ${req.originalUrl} is not an endpoint on the server` });
 });
 app.use("/{any}", errorHandler);
-//# sourceMappingURL=server.js.map

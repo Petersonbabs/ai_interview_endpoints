@@ -1,5 +1,5 @@
 import { Schema, model } from "mongoose";
-import constants from "../utils/constants";
+import constants from "../utils/constants.js";
 const InterviewSchema = new Schema({
     user: { type: Schema.Types.ObjectId, ref: "users", required: true },
     title: { type: String, required: true, trim: true },
@@ -13,4 +13,3 @@ const InterviewSchema = new Schema({
 }, { timestamps: true });
 const InterviewModel = model("Interview", InterviewSchema);
 export default InterviewModel;
-//# sourceMappingURL=interview.model.js.map

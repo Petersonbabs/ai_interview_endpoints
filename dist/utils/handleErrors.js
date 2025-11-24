@@ -12,4 +12,3 @@ function throwError(message, code = 400) {
 const handleCastErrorExceptionForInvalidObjectId = () => throwError('Invalid Parameter. Resource Not Found');
 const isCastError = (error = '') => error.toString().indexOf('CastError') !== -1;
 export { throwError, isCastError, handleCastErrorExceptionForInvalidObjectId };
-//# sourceMappingURL=handleErrors.js.map

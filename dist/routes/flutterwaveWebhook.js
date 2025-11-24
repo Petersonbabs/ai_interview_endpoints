@@ -31,4 +31,3 @@ router.post('/webhook', express.json(), async (req, res) => {
     res.sendStatus(200);
 });
 export default router;
-//# sourceMappingURL=flutterwaveWebhook.js.map

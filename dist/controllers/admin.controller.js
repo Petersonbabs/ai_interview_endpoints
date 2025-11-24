@@ -82,4 +82,3 @@ export const getSubsHandler = async (req, res, next) => {
         return res.status(400).json({ success: false, message: error.message || "Failed to fetch subscriptions" });
     }
 };
-//# sourceMappingURL=admin.controller.js.map

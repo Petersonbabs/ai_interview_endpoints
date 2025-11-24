@@ -8,4 +8,3 @@ const errorHandler = (err, req, res) => {
     });
 };
 export default errorHandler;
-//# sourceMappingURL=errorHandler.js.map

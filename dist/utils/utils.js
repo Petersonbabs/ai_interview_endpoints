@@ -28,4 +28,3 @@ export function generateOTP(length = 6) {
     }
     return otp;
 }
-//# sourceMappingURL=utils.js.map

@@ -36,4 +36,3 @@ export const sendEmail = async ({ Subject, Email, Html }) => {
     }
 };
 export default transporter;
-//# sourceMappingURL=nodemailer.js.map

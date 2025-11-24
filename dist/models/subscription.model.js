@@ -18,4 +18,3 @@ const subscriptionSchema = new mongoose.Schema({
         ]
     }
 }, { timestamps: true });
-//# sourceMappingURL=subscription.model.js.map

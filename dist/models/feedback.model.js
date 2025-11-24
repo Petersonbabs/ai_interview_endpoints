@@ -55,4 +55,3 @@ const FeedbackSchema = new Schema({
     explanation_of_hiring_probability: { type: String, default: "" },
 }, { timestamps: true });
 export default mongoose.model("Feedback", FeedbackSchema);
-//# sourceMappingURL=feedback.model.js.map

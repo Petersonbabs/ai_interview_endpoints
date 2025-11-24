@@ -13,4 +13,3 @@ export const verifyGoogleToken = async (token) => {
         profilePic: payload?.picture
     };
 };
-//# sourceMappingURL=Google.js.map

@@ -14,4 +14,3 @@ export default {
         Mixed: "Mixed"
     }
 };
-//# sourceMappingURL=constants.js.map

@@ -22,4 +22,3 @@ const BugReportSchema = new Schema({
     meta: Schema.Types.Mixed,
 }, { timestamps: true });
 export default models.BugReport || model("BugReport", BugReportSchema);
-//# sourceMappingURL=bug.model.js.map

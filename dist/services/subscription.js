@@ -43,4 +43,3 @@ class SubscriptionService {
     }
 }
 export default SubscriptionService;
-//# sourceMappingURL=subscription.js.map

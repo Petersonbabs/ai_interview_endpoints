@@ -1,7 +1,7 @@
-import { createInterview, deleteInterview, generateFeedback, getInterviewById, getInterviewFeedback, getMyInterviews, updateInterview } from "../controllers/interview.controller";
-import router from "../core/routerConfig";
-import { isSubscriber } from "../middlewares/checkPlan";
-import { authenticate } from "../utils/userAuth";
+import { createInterview, deleteInterview, generateFeedback, getInterviewById, getInterviewFeedback, getMyInterviews, updateInterview } from "../controllers/interview.controller.js";
+import router from "../core/routerConfig.js";
+import { isSubscriber } from "../middlewares/checkPlan.js";
+import { authenticate } from "../utils/userAuth.js";
 const interviewRouter = router;
 interviewRouter.route("/interview")
     .post(authenticate, isSubscriber, createInterview)
@@ -13,4 +13,3 @@ interviewRouter.route("/interview/:interviewId")
 interviewRouter.route("/interview/:interviewId/feedback").post(generateFeedback)
     .get(getInterviewFeedback);
 export default interviewRouter;
-//# sourceMappingURL=interview.route.js.map

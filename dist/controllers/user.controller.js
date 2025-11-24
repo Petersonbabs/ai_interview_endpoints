@@ -14,4 +14,3 @@ export const updateUser = async (req, res) => {
         return res.status(400).json({ success: false, message: error.message || "Unable to update user" });
     }
 };
-//# sourceMappingURL=user.controller.js.map

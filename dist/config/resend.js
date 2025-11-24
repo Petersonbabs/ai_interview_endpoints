@@ -22,4 +22,3 @@ async function sendEmail({ Subject, Email, Html }) {
     }
 }
 export { sendEmail };
-//# sourceMappingURL=resend.js.map

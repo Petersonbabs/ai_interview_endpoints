@@ -14,4 +14,3 @@ export default class Development {
         }
     }
 }
-//# sourceMappingURL=development.js.map

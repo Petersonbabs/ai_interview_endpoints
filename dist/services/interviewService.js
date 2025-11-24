@@ -1,9 +1,9 @@
 import { generateObject, generateText } from "ai";
-import InterviewModel from "../models/interview.model";
-import googleAi from "../config/gemini";
-import { feedbackPrompt, interviewQuestionsPropmt } from "../utils/aiPrompts";
-import { feedbackSchema } from "../validators/interviewSchema";
-import feedbackModel from "../models/feedback.model";
+import InterviewModel from "../models/interview.model.js";
+import googleAi from "../config/gemini.js";
+import { feedbackPrompt, interviewQuestionsPropmt } from "../utils/aiPrompts.js";
+import { feedbackSchema } from "../validators/interviewSchema.js";
+import feedbackModel from "../models/feedback.model.js";
 class InterviewService {
     data;
     errors;
@@ -141,4 +141,3 @@ class InterviewService {
     }
 }
 export default InterviewService;
-//# sourceMappingURL=interviewService.js.map

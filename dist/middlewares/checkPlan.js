@@ -25,4 +25,3 @@ export const isSubscriber = async (req, res, next) => {
     }
     next();
 };
-//# sourceMappingURL=checkPlan.js.map

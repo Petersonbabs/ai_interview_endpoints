@@ -13,4 +13,3 @@ class BaseController {
     }
 }
 export default BaseController;
-//# sourceMappingURL=baseController.js.map

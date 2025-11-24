@@ -7,4 +7,3 @@ const tokenSchema = new mongoose.Schema({
 });
 const blackListTokenModel = mongoose.model("blacklistedtokens", tokenSchema);
 export default blackListTokenModel;
-//# sourceMappingURL=blackListedToken.js.map

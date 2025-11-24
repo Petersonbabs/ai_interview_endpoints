@@ -39,4 +39,3 @@ export const getSubscription = async (email) => {
 export const cancelSubscription = async (id) => {
     const response = await flw.Subscription.cancel({ id });
 };
-//# sourceMappingURL=flutterwave.js.map

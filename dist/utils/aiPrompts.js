@@ -141,4 +141,3 @@ export const feedbackPrompt = (data) => {
 
     `;
 };
-//# sourceMappingURL=aiPrompts.js.map

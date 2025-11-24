@@ -74,4 +74,3 @@ class UserService {
     }
 }
 export default UserService;
-//# sourceMappingURL=user.js.map

@@ -21,4 +21,3 @@ const initFirebaseAdmin = () => {
     };
 };
 export const { auth, db } = initFirebaseAdmin();
-//# sourceMappingURL=firebaseAdmin.js.map

@@ -9,4 +9,3 @@ adminRouter.post("/reset-password", resetPasswordHandler);
 adminRouter.post("/logout", isAdmin, logoutAdmin);
 adminRouter.get("/fetch-subscriptions", isAdmin, getSubsHandler);
 export default adminRouter;
-//# sourceMappingURL=admin.js.map
