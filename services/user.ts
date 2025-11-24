@@ -1,6 +1,6 @@
-import { JWT_SECRET } from "../core/config";
-import userModel from "../models/user.model";
-import { AuthProviders } from "../types";
+import { JWT_SECRET } from "../core/config.js";
+import userModel from "../models/user.model.js";
+import { AuthProviders } from "../types/index.js";
 import jwt from "jsonwebtoken"
 
 class UserService {
@@ -88,7 +88,6 @@ class UserService {
         return {
             success: true,
             token,
-            user,
         };
     }
 

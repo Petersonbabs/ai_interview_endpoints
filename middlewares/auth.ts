@@ -1,6 +1,6 @@
 import { NextFunction, Request, Response } from "express";
-import blackListTokenModel from "../models/blackListedToken";
-import adminModel from "../models/admin.model"
+import blackListTokenModel from "../models/blackListedToken.js";
+import adminModel from "../models/admin.model.js"
 import jwt, { JwtPayload } from "jsonwebtoken";
 
 export const isAdmin = async (req: any, res: Response, next: NextFunction) => {

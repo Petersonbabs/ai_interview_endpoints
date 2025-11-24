@@ -1,5 +1,5 @@
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
-import userModel from "../models/user.model";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.js";
+import userModel from "../models/user.model.js";
 
 class SubscriptionService {
     data: any;
@@ -30,6 +30,7 @@ class SubscriptionService {
                 return;
             }
             user.subscription = {
+                isActive: true,
                 plan,
                 activatedAt: new Date(),
                 expiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), 

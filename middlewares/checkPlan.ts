@@ -1,4 +1,4 @@
-import { IUser } from "../types/index"
+import { IUser } from "../types/index.js"
 import { NextFunction, Response } from "express"
 
 export const checkPlan = (allowedPlans: Array<"FREE" | "PRO"> = []) => {
@@ -22,3 +22,13 @@ export const checkPlan = (allowedPlans: Array<"FREE" | "PRO"> = []) => {
     };
 };
 
+export const isSubscriber = async (req: any, res: Response, next:NextFunction) => {
+    const user = req.user as IUser
+    if (!user.subscription?.isActive) {
+        return res.status(403).json({
+            success: false,
+            message: "Only subscribers can perform this action"
+        })
+    }
+    next()
+}

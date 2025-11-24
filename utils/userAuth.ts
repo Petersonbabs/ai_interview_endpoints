@@ -1,11 +1,11 @@
 import { Request, Response, NextFunction, RequestHandler } from "express";
-import BaseController from "../utils/baseController";
-import { handleCastErrorExceptionForInvalidObjectId, isCastError, throwError } from "../utils/handleErrors";
-import BlacklistedTokenModel from "../models/blackListedToken"
-import { JWT_EXP, JWT_SECRET } from "../core/config"
+import BaseController from "../utils/baseController.js";
+import { handleCastErrorExceptionForInvalidObjectId, isCastError, throwError } from "../utils/handleErrors.js";
+import BlacklistedTokenModel from "../models/blackListedToken.js"
+import { JWT_EXP, JWT_SECRET } from "../core/config.js"
 import jwt from "jsonwebtoken"
-import userModel from "../models/user.model";
-import constants from "./constants";
+import userModel from "../models/user.model.js";
+import constants from "./constants.js";
 
 export async function generateAuthToken(payload: any) {
     return jwt.sign(payload, JWT_SECRET!, { expiresIn: "30d" });

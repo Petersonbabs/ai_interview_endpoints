@@ -1,4 +1,4 @@
-import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job";
+import { EXPERIENCE_LEVEL, JOB_TYPE } from "../constants/job.js";
 
 export enum GENDER {
     MALE = "MALE",
@@ -30,6 +30,7 @@ export interface IUser {
         activatedAt: Date;
         expiresAt: Date;
         allowedActions: string[];
+        isActive: boolean;
     };
     profilePic: string;
     provider: AuthProviders;

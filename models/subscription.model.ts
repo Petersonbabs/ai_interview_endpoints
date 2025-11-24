@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
-import { ISubscription } from "../types/subscription";
-import { SUBSCRIPTION_PLANS } from "../constants/actions";
+import { ISubscription } from "../types/subscription.js";
+import { SUBSCRIPTION_PLANS } from "../constants/actions.js";
 
 const subscriptionSchema = new mongoose.Schema<ISubscription>({
     user: { type: mongoose.Schema.Types.ObjectId, ref: "users", required: true },
