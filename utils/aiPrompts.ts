@@ -1,5 +1,5 @@
-import { EXPERIENCE_LEVEL } from "../constants/job";
-import { InterviewType, TranscriptEntry } from "../types/interview"
+import { EXPERIENCE_LEVEL } from "../constants/job.js";
+import { InterviewType, TranscriptEntry } from "../types/interview.js"
 
 export interface GenerateInterviewParams {
     interviewType: InterviewType;

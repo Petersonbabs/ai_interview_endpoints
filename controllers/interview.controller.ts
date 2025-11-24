@@ -1,6 +1,6 @@
 import { Response } from "express";
-import InterviewService from "../services/interviewService";
-import InterviewModel from "../models/interview.model";
+import InterviewService from "../services/interviewService.js";
+import InterviewModel from "../models/interview.model.js";
 
 async function createInterview(req: any, res: Response) {
     try {

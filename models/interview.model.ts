@@ -1,6 +1,6 @@
 import { Schema, model, Document, Types } from "mongoose";
-import { IInterview } from "../types/interview";
-import constants from "../utils/constants";
+import { IInterview } from "../types/interview.js";
+import constants from "../utils/constants.js";
 
 const InterviewSchema = new Schema<IInterview>({
     user: { type: Schema.Types.ObjectId, ref: "users", required: true },

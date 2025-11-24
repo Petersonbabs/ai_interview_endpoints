@@ -1,11 +1,11 @@
 import { generateObject, generateText } from "ai";
-import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions";
-import InterviewModel from "../models/interview.model";
-import userModel from "../models/user.model";
-import googleAi from "../config/gemini";
-import { feedbackPrompt, GenerateFeedbackParams, GenerateInterviewParams, interviewQuestionsPropmt } from "../utils/aiPrompts";
-import { feedbackSchema, questionsSchema } from "../validators/interviewSchema";
-import feedbackModel from "../models/feedback.model";
+import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constants/actions.js";
+import InterviewModel from "../models/interview.model.js";
+import userModel from "../models/user.model.js";
+import googleAi from "../config/gemini.js";
+import { feedbackPrompt, GenerateFeedbackParams, GenerateInterviewParams, interviewQuestionsPropmt } from "../utils/aiPrompts.js";
+import { feedbackSchema, questionsSchema } from "../validators/interviewSchema.js";
+import feedbackModel from "../models/feedback.model.js";
 
 class InterviewService {
     data: any;
