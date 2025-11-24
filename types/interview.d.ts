@@ -15,3 +15,10 @@ interface IInterview extends Document {
     updatedAt: Date;
     status: "Upcoming" | "Completed" | "In-progress";
 }
+
+interface TranscriptEntry {
+    speaker: "interviewer" | "candidate";
+    message: string;
+    timestamp?: string;
+}
+

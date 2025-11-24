@@ -69,10 +69,39 @@ async function deleteInterview(req: any, res: Response) {
     }
 }
 
+async function generateFeedback(req: any, res: Response) {
+    try {
+        const { interviewId } = req.params
+        const userId = req.user?._id
+        const interviewService = new InterviewService({ interviewId }, userId)
+        const result = await interviewService.generateFeedback({ ...req.body })
+        res.status(200).json(result)
+    } catch (error: any) {
+        console.log(error)
+        return res.status(400).json({ success: false, message: error.message || "Unable to generate interview" })
+    }
+}
+
+
+async function getInterviewFeedback(req: any, res: Response) {
+    try {
+        const { interviewId } = req.params
+        const userId = req.user?._id
+        const interviewService = new InterviewService({ interviewId }, userId)
+        const result = await interviewService.getInterviewFeedback()
+        res.status(200).json(result)
+    } catch (error: any) {
+        console.log(error)
+        return res.status(400).json({ success: false, message: error.message || "Unable to generate interview" })
+    }
+}
+
 export {
     createInterview,
     getMyInterviews,
     getInterviewById,
     updateInterview,
-    deleteInterview
+    deleteInterview,
+    generateFeedback,
+    getInterviewFeedback
 }

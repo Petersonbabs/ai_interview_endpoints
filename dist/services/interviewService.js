@@ -1,7 +1,9 @@
-import { generateText } from "ai";
+import { generateObject, generateText } from "ai";
 import InterviewModel from "../models/interview.model";
 import googleAi from "../config/gemini";
-import { interviewQuestionsPropmt } from "../utils/aiPrompts";
+import { feedbackPrompt, interviewQuestionsPropmt } from "../utils/aiPrompts";
+import { feedbackSchema } from "../validators/interviewSchema";
+import feedbackModel from "../models/feedback.model";
 class InterviewService {
     data;
     errors;
@@ -110,6 +112,32 @@ class InterviewService {
             console.log(error);
             throw new Error(error.message || "Unable to delete interview");
         }
+    }
+    // =====================
+    //   GENERATE FEEDBACK
+    // =====================
+    async generateFeedback(data) {
+        const { interviewId } = this.data;
+        if (!this.validateInput(["interviewId"])) {
+            return { success: false, error: this.errors };
+        }
+        const { object: feedback } = await generateObject({
+            model: googleAi("gemini-2.5-flash"),
+            prompt: feedbackPrompt(data),
+            schema: feedbackSchema
+        });
+        const newFeedback = await feedbackModel.create({ ...feedback, interviewId, user: this.userId });
+        return newFeedback;
+    }
+    // =====================
+    //   GET INTERVIEW FEEDBACK
+    // =====================
+    async getInterviewFeedback() {
+        const { interviewId } = this.data;
+        if (!this.validateInput(["interviewId"])) {
+            return { success: false, error: this.errors };
+        }
+        return feedbackModel.findOne({ interviewId });
     }
 }
 export default InterviewService;

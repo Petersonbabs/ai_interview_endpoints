@@ -3,8 +3,9 @@ import { SUBSCRIBER_ACTIONS, SUBSCRIPTION_PLANS, USER_ACTIONS } from "../constan
 import InterviewModel from "../models/interview.model";
 import userModel from "../models/user.model";
 import googleAi from "../config/gemini";
-import { GenerateInterviewParams, interviewQuestionsPropmt } from "../utils/aiPrompts";
-import { questionsSchema } from "../validators/interviewSchema";
+import { feedbackPrompt, GenerateFeedbackParams, GenerateInterviewParams, interviewQuestionsPropmt } from "../utils/aiPrompts";
+import { feedbackSchema, questionsSchema } from "../validators/interviewSchema";
+import feedbackModel from "../models/feedback.model";
 
 class InterviewService {
     data: any;
@@ -62,7 +63,7 @@ class InterviewService {
         const { page = 1, limit = 10, status = "Completed" } = this.data
         const filter: any = { user: this.userId }
         if (status) {
-            filter.status = {$regex: status, $options: 'i'}
+            filter.status = { $regex: status, $options: 'i' }
         }
         const interviews = await InterviewModel.find(filter).sort({ createdAt: -1 }).skip((page - 1) * limit).limit(limit)
         const total = await InterviewModel.countDocuments(filter)
@@ -88,7 +89,7 @@ class InterviewService {
             throw new Error("Interview not found")
         }
         return interview
-    }   
+    }
 
     // ====================
     // UPDATE INTERVIEW
@@ -128,6 +129,33 @@ class InterviewService {
         }
     }
 
+    // =====================
+    //   GENERATE FEEDBACK
+    // =====================
+    async generateFeedback(data: GenerateFeedbackParams) {
+        const { interviewId } = this.data
+        if (!this.validateInput(["interviewId"])) {
+            return { success: false, error: this.errors }
+        }
+        const { object: feedback } = await generateObject({
+            model: googleAi("gemini-2.5-flash"),
+            prompt: feedbackPrompt(data),
+            schema: feedbackSchema
+        })
+        const newFeedback = await feedbackModel.create({ ...feedback, interviewId, user: this.userId })
+        return newFeedback
+    }
+
+    // =====================
+    //   GET INTERVIEW FEEDBACK
+    // =====================
+    async getInterviewFeedback() {
+        const { interviewId } = this.data
+        if (!this.validateInput(["interviewId"])) {
+            return { success: false, error: this.errors }
+        }
+        return feedbackModel.findOne({ interviewId })
+    }
 }
 
 export default InterviewService;
