@@ -10,7 +10,7 @@ declare class UserService {
         user?: undefined;
         token?: undefined;
     } | {
-        user: import("mongoose").Document<unknown, {}, import("../types").IUser, {}, {}> & import("../types").IUser & {
+        user: import("mongoose").Document<unknown, {}, import("../types").IUser, {}> & import("../types").IUser & {
             _id: import("mongoose").Types.ObjectId;
         } & {
             __v: number;
@@ -34,7 +34,7 @@ declare class UserService {
         user?: undefined;
     } | {
         success: boolean;
-        user: (import("mongoose").Document<unknown, {}, import("../types").IUser, {}, {}> & import("../types").IUser & {
+        user: (import("mongoose").Document<unknown, {}, import("../types").IUser, {}> & import("../types").IUser & {
             _id: import("mongoose").Types.ObjectId;
         } & {
             __v: number;

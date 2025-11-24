@@ -48,8 +48,8 @@ export interface IFeedback extends Document {
     interviewId: Types.ObjectId;
     user: Types.ObjectId;
 }
-declare const _default: mongoose.Model<IFeedback, {}, {}, {}, mongoose.Document<unknown, {}, IFeedback, {}, {}> & IFeedback & Required<{
-    _id: Types.ObjectId;
+declare const _default: mongoose.Model<IFeedback, {}, {}, {}, mongoose.Document<unknown, {}, IFeedback, {}> & IFeedback & Required<{
+    _id: unknown;
 }> & {
     __v: number;
 }, any>;

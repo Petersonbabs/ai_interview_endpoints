@@ -6,8 +6,8 @@ declare class InterviewService {
     sessionId?: string;
     constructor(data: any, userId?: string, sessionId?: string);
     private validateInput;
-    createInterview(): Promise<(import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}, {}> & import("../types/interview").IInterview & Required<{
-        _id: import("mongoose").Types.ObjectId;
+    createInterview(): Promise<(import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}> & import("../types/interview").IInterview & Required<{
+        _id: unknown;
     }> & {
         __v: number;
     }) | {
@@ -23,19 +23,19 @@ declare class InterviewService {
             limit: number;
             pages: number;
         };
-        interviews: (import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}, {}> & import("../types/interview").IInterview & Required<{
-            _id: import("mongoose").Types.ObjectId;
+        interviews: (import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}> & import("../types/interview").IInterview & Required<{
+            _id: unknown;
         }> & {
             __v: number;
         })[];
     }>;
-    fetchInterviewById(interviewId: string): Promise<import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}, {}> & import("../types/interview").IInterview & Required<{
-        _id: import("mongoose").Types.ObjectId;
+    fetchInterviewById(interviewId: string): Promise<import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}> & import("../types/interview").IInterview & Required<{
+        _id: unknown;
     }> & {
         __v: number;
     }>;
-    updateInterview(interviewId: string, updateData: any): Promise<import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}, {}> & import("../types/interview").IInterview & Required<{
-        _id: import("mongoose").Types.ObjectId;
+    updateInterview(interviewId: string, updateData: any): Promise<import("mongoose").Document<unknown, {}, import("../types/interview").IInterview, {}> & import("../types/interview").IInterview & Required<{
+        _id: unknown;
     }> & {
         __v: number;
     }>;
@@ -43,16 +43,16 @@ declare class InterviewService {
         success: boolean;
         message: string;
     }>;
-    generateFeedback(data: GenerateFeedbackParams): Promise<(import("mongoose").Document<unknown, {}, import("../models/feedback.model").IFeedback, {}, {}> & import("../models/feedback.model").IFeedback & Required<{
-        _id: import("mongoose").Types.ObjectId;
+    generateFeedback(data: GenerateFeedbackParams): Promise<(import("mongoose").Document<unknown, {}, import("../models/feedback.model").IFeedback, {}> & import("../models/feedback.model").IFeedback & Required<{
+        _id: unknown;
     }> & {
         __v: number;
     }) | {
         success: boolean;
         error: string[];
     }>;
-    getInterviewFeedback(): Promise<(import("mongoose").Document<unknown, {}, import("../models/feedback.model").IFeedback, {}, {}> & import("../models/feedback.model").IFeedback & Required<{
-        _id: import("mongoose").Types.ObjectId;
+    getInterviewFeedback(): Promise<(import("mongoose").Document<unknown, {}, import("../models/feedback.model").IFeedback, {}> & import("../models/feedback.model").IFeedback & Required<{
+        _id: unknown;
     }> & {
         __v: number;
     }) | {

@@ -12,7 +12,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@ai-sdk/google": "^2.0.39",
+    "@ai-sdk/google": "^2.0.42",
     "ai": "^5.0.97",
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",

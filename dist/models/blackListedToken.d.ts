@@ -3,7 +3,7 @@ declare const blackListTokenModel: mongoose.Model<{
     token: string;
 }, {}, {}, {}, mongoose.Document<unknown, {}, {
     token: string;
-}, {}, mongoose.DefaultSchemaOptions> & {
+}, {}> & {
     token: string;
 } & {
     _id: mongoose.Types.ObjectId;
@@ -13,7 +13,7 @@ declare const blackListTokenModel: mongoose.Model<{
     token: string;
 }, mongoose.Document<unknown, {}, mongoose.FlatRecord<{
     token: string;
-}>, {}, mongoose.ResolveSchemaOptions<mongoose.DefaultSchemaOptions>> & mongoose.FlatRecord<{
+}>, {}> & mongoose.FlatRecord<{
     token: string;
 }> & {
     _id: mongoose.Types.ObjectId;
