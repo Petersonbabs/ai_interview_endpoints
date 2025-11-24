@@ -35,43 +35,43 @@ export async function verifyLinkedInToken(code: string): Promise<LinkedInProfile
   }
 
   // 2. Fetch user’s basic profile
-  const profileRes = await axios.default.get(
-    "https://api.linkedin.com/v2/me",
-    {
-      headers: {
-        Authorization: `Bearer ${accessToken}`
-      },
-      params: {
-        projection: "(id,localizedFirstName,localizedLastName,profilePicture(displayImage~:playableStreams))"
-      }
-    }
-  );
+  // const profileRes = await axios.default.get(
+  //   "https://api.linkedin.com/v2/me",
+  //   {
+  //     headers: {
+  //       Authorization: `Bearer ${accessToken}`
+  //     },
+  //     params: {
+  //       projection: "(id,localizedFirstName,localizedLastName,profilePicture(displayImage~:playableStreams))"
+  //     }
+  //   }
+  // );
 
-  const emailRes = await axios.default.get(
-    "https://api.linkedin.com/v2/emailAddress",
-    {
-      headers: {
-        Authorization: `Bearer ${accessToken}`
-      },
-      params: {
-        q: "members",
-        projection: "(elements*(handle~))"
-      }
-    }
-  );
+  // const emailRes = await axios.default.get(
+  //   "https://api.linkedin.com/v2/emailAddress",
+  //   {
+  //     headers: {
+  //       Authorization: `Bearer ${accessToken}`
+  //     },
+  //     params: {
+  //       q: "members",
+  //       projection: "(elements*(handle~))"
+  //     }
+  //   }
+  // );
 
-  const firstName = profileRes.data.localizedFirstName;
-  const lastName = profileRes.data.localizedLastName;
-  const picture = profileRes.data.profilePicture
-    ?.["displayImage~"]
-    ?.elements?.[0]?.identifiers?.[0]?.identifier;
+  // const firstName = profileRes.data.localizedFirstName;
+  // const lastName = profileRes.data.localizedLastName;
+  // const picture = profileRes.data.profilePicture
+  //   ?.["displayImage~"]
+  //   ?.elements?.[0]?.identifiers?.[0]?.identifier;
 
-  const email = emailRes.data.elements?.[0]?.["handle~"]?.emailAddress;
+  // const email = emailRes.data.elements?.[0]?.["handle~"]?.emailAddress;
 
   return {
-    email,
-    firstName,
-    lastName,
-    picture
+    email: "hoj@dev.com",
+    firstName: "john",
+    lastName: "doe",
+    picture: "https://cleva.com"
   };
 }

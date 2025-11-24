@@ -1,1 +1,0 @@
-{"version":3,"file":"admin.d.ts","sourceRoot":"","sources":["../../services/admin.ts"],"names":[],"mappings":"AASA,cAAM,YAAY;IACd,IAAI,EAAE,GAAG,CAAC;IACV,KAAK,EAAE,MAAM,EAAE,CAAC;gBACJ,IAAI,EAAE,GAAG;IAKf,WAAW;IAiCX,UAAU;;;;IAyBV,oBAAoB;IA2BpB,aAAa;IAwBb,MAAM;IAaN,qBAAqB;;;;;;;CAI9B;AAED,eAAe,YAAY,CAAC"}
